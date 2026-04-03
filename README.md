@@ -1,27 +1,44 @@
-# Crisis Política
+# Crisis Política v0.2
 
-Prototipo jugable en HTML/CSS/JS para GitHub Pages.
+Prototipo narrativo web listo para GitHub Pages.
 
-## Qué incluye
-- Creación de personaje
-- 5 escenas jugables + balance final
-- Variables visibles y ocultas
-- Guardado local en navegador
-- Estética política simple con SVG originales
+## Cómo actualizarlo en GitHub
 
-## Cómo subirlo a GitHub Pages
-1. Crear un repositorio nuevo en GitHub.
-2. Subir todos estos archivos conservando la estructura de carpetas.
-3. Ir a **Settings > Pages**.
-4. En **Build and deployment**, elegir **Deploy from a branch**.
-5. Seleccionar la rama principal (`main`) y carpeta `/root`.
-6. Guardar.
-7. Esperar a que GitHub publique el sitio.
+### Opción simple: subir archivos desde la web
+1. Entrá a tu repositorio en GitHub.
+2. Abrí `Add file` > `Upload files`.
+3. Arrastrá encima los archivos de esta carpeta.
+4. Confirmá el commit.
+5. Si usás GitHub Pages, los cambios se publican solos.
+
+### Opción prolija: reemplazar solo los archivos que cambiaron
+- `index.html`
+- `style.css`
+- `game.js`
+- `data/events.json`
+
+Subilos y reemplazá los anteriores.
+
+## Cómo probarlo localmente
+1. Descomprimí el zip.
+2. Abrí la carpeta en VS Code.
+3. Si tenés la extensión Live Server, hacé clic derecho en `index.html` > `Open with Live Server`.
+
+También puede funcionar abriendo `index.html` directo en el navegador, aunque con Live Server evitás problemas de lectura del JSON.
+
+## Qué cambia en esta versión
+- reescritura del tono del inicio
+- escenas más densas
+- toma de fábrica
+- conflicto universitario
+- presión judicial
+- variables mejor relacionadas
+- finales más interesantes
 
 ## Próximo paso sugerido
-Expandir `data/events.json` para agregar:
-- feminismo y universidad
-- lawfare
-- gobernadores por bloque
-- ayuda extranjera y comercio
-- rutas más largas
+Expandir:
+- feminismo
+- gobernadores por bloque visible
+- prensa y operaciones
+- fenómeno piquetero
+- cadenas provinciales
