@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#241b1b"/>
+  <rect y="650" width="1600" height="250" fill="#151010"/>
+  <g fill="#171112">
+    <circle cx="180" cy="620" r="40"/><rect x="145" y="660" width="70" height="120"/>
+    <circle cx="340" cy="610" r="44"/><rect x="302" y="654" width="76" height="130"/>
+    <circle cx="520" cy="620" r="40"/><rect x="485" y="660" width="70" height="120"/>
+    <circle cx="700" cy="610" r="44"/><rect x="662" y="654" width="76" height="130"/>
+    <circle cx="880" cy="620" r="40"/><rect x="845" y="660" width="70" height="120"/>
+    <circle cx="1060" cy="610" r="44"/><rect x="1022" y="654" width="76" height="130"/>
+    <circle cx="1240" cy="620" r="40"/><rect x="1205" y="660" width="70" height="120"/>
+  </g>
+  <g fill="#922a2a">
+    <rect x="250" y="260" width="16" height="360"/><polygon points="266,270 490,340 266,430"/>
+    <rect x="760" y="220" width="16" height="400"/><polygon points="776,230 1060,320 776,430"/>
+    <rect x="1160" y="260" width="16" height="360"/><polygon points="1176,270 1430,350 1176,430"/>
+  </g>
+  <text x="80" y="120" fill="#f3e8d6" font-size="58" font-family="Georgia">Movilización y poder popular</text>
+</svg>

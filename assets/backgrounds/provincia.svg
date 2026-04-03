@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#232126"/>
+  <rect y="640" width="1600" height="260" fill="#17151a"/>
+  <g fill="#4a3f46">
+    <rect x="110" y="260" width="220" height="380"/>
+    <rect x="380" y="200" width="160" height="440"/>
+    <rect x="590" y="300" width="230" height="340"/>
+    <rect x="870" y="180" width="170" height="460"/>
+    <rect x="1100" y="250" width="260" height="390"/>
+  </g>
+  <g fill="#be9a59" opacity="0.9">
+    <circle cx="1260" cy="420" r="130"/>
+    <path d="M1080,640 q180,-160 360,0" fill="#934141"/>
+  </g>
+  <text x="80" y="120" fill="#f3e8d6" font-size="58" font-family="Georgia">Crisis provincial</text>
+</svg>

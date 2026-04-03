@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#1a1b22"/>
+  <rect y="650" width="1600" height="250" fill="#101116"/>
+  <g fill="#2f3541">
+    <rect x="180" y="340" width="180" height="310"/>
+    <rect x="440" y="280" width="220" height="370"/>
+    <rect x="760" y="260" width="260" height="390"/>
+    <rect x="1100" y="320" width="220" height="330"/>
+  </g>
+  <g fill="#d6c9b4" opacity="0.8">
+    <rect x="540" y="580" width="12" height="120"/>
+    <rect x="600" y="560" width="12" height="140"/>
+    <rect x="660" y="545" width="12" height="155"/>
+    <rect x="720" y="570" width="12" height="130"/>
+  </g>
+  <path d="M260 640 Q 800 300 1360 640" stroke="#9d3030" stroke-width="16" fill="none" opacity="0.8"/>
+  <text x="80" y="120" fill="#f3e8d6" font-size="58" font-family="Georgia">Operativo de orden</text>
+</svg>

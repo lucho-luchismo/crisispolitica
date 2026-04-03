@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#4a1f25"/>
+      <stop offset="100%" stop-color="#1c1417"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <rect y="650" width="1600" height="250" fill="#181113"/>
+  <rect x="420" y="230" width="760" height="420" rx="8" fill="#d7a4a6" opacity="0.95"/>
+  <rect x="500" y="170" width="600" height="90" fill="#d7a4a6"/>
+  <rect x="740" y="130" width="120" height="60" fill="#c48e92"/>
+  <g fill="#f4e8d3" opacity="0.85">
+    <rect x="520" y="300" width="60" height="160"/>
+    <rect x="620" y="300" width="60" height="160"/>
+    <rect x="720" y="300" width="60" height="160"/>
+    <rect x="820" y="300" width="60" height="160"/>
+    <rect x="920" y="300" width="60" height="160"/>
+    <rect x="1020" y="300" width="60" height="160"/>
+  </g>
+  <rect x="720" y="480" width="160" height="170" fill="#8c3a46"/>
+  <text x="80" y="120" fill="#f3e8d6" font-size="58" font-family="Georgia">Despacho presidencial</text>
+</svg>

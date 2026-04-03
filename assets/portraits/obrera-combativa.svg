@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="none"/>
+  <ellipse cx="200" cy="470" rx="120" ry="24" fill="#000" opacity="0.15"/>
+  <path d="M110 500 L145 292 L255 292 L290 500" fill="#7a2b2b"/>
+  <circle cx="200" cy="160" r="78" fill="#b9785f"/>
+  <path d="M120 130 q80-86 160 0 q-8-76-80-76 q-72 0-80 76z" fill="#1f1918"/>
+  <rect x="163" y="230" width="74" height="82" rx="18" fill="#b9785f"/>
+  <circle cx="172" cy="165" r="7" fill="#231919"/>
+  <circle cx="228" cy="165" r="7" fill="#231919"/>
+  <path d="M164 208 q36 18 72 0" stroke="#72483e" stroke-width="5" fill="none"/>
+  <rect x="255" y="70" width="10" height="250" fill="#d0b36a" transform="rotate(18 255 70)"/>
+  <polygon points="285,80 360,120 295,165" fill="#922a2a"/>
+  <text x="200" y="42" text-anchor="middle" fill="#f3e8d6" font-size="24" font-family="Georgia">Dirigente obrera</text>
+</svg>

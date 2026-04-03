@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#1f1c22"/>
+  <rect y="650" width="1600" height="250" fill="#151218"/>
+  <ellipse cx="800" cy="250" rx="180" ry="120" fill="#c4a35b"/>
+  <rect x="480" y="280" width="640" height="370" fill="#8a7466"/>
+  <g fill="#efe4d0" opacity="0.9">
+    <rect x="560" y="360" width="50" height="180"/>
+    <rect x="670" y="360" width="50" height="180"/>
+    <rect x="780" y="360" width="50" height="180"/>
+    <rect x="890" y="360" width="50" height="180"/>
+    <rect x="1000" y="360" width="50" height="180"/>
+  </g>
+  <text x="80" y="120" fill="#f3e8d6" font-size="58" font-family="Georgia">Cerco parlamentario</text>
+</svg>

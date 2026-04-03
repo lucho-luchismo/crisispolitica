@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="none"/>
+  <ellipse cx="200" cy="470" rx="120" ry="24" fill="#000" opacity="0.15"/>
+  <path d="M110 500 L150 290 L250 290 L290 500" fill="#503535"/>
+  <circle cx="200" cy="162" r="80" fill="#b97c63"/>
+  <path d="M122 138 q78-110 156 0 q-5-94-78-94 q-73 0-78 94z" fill="#251b1e"/>
+  <rect x="162" y="235" width="76" height="82" rx="18" fill="#b97c63"/>
+  <circle cx="172" cy="168" r="7" fill="#231919"/>
+  <circle cx="228" cy="168" r="7" fill="#231919"/>
+  <path d="M166 210 q34 18 68 0" stroke="#71483f" stroke-width="5" fill="none"/>
+  <text x="200" y="42" text-anchor="middle" fill="#f3e8d6" font-size="26" font-family="Georgia">Territorio</text>
+</svg>

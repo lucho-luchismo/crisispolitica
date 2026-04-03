@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#2c2421"/>
+  <rect y="650" width="1600" height="250" fill="#1a1716"/>
+  <rect x="0" y="560" width="1600" height="110" fill="#383334"/>
+  <g stroke="#cfc4af" stroke-width="5">
+    <line x1="120" y1="600" x2="1480" y2="600"/>
+    <line x1="120" y1="630" x2="1480" y2="630"/>
+  </g>
+  <g fill="#1b1515">
+    <circle cx="260" cy="585" r="28"/><rect x="235" y="610" width="50" height="80"/>
+    <circle cx="430" cy="585" r="28"/><rect x="405" y="610" width="50" height="80"/>
+    <circle cx="620" cy="585" r="28"/><rect x="595" y="610" width="50" height="80"/>
+    <circle cx="980" cy="585" r="28"/><rect x="955" y="610" width="50" height="80"/>
+    <circle cx="1160" cy="585" r="28"/><rect x="1135" y="610" width="50" height="80"/>
+  </g>
+  <g fill="#8c2323">
+    <rect x="320" y="370" width="18" height="220"/>
+    <polygon points="338,380 560,450 338,520"/>
+    <rect x="1060" y="350" width="18" height="240"/>
+    <polygon points="1078,360 1310,430 1078,520"/>
+  </g>
+  <text x="80" y="120" fill="#f3e8d6" font-size="58" font-family="Georgia">Corte en los accesos</text>
+</svg>

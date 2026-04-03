@@ -1,0 +1,266 @@
+{
+  "intro": {
+    "id": "intro",
+    "day": 1,
+    "chapter": "Prólogo",
+    "title": "La noche de la victoria",
+    "speaker": "Jefe de Gabinete",
+    "portrait": "assets/portraits/jefe-gabinete.svg",
+    "background": "assets/backgrounds/casa-rosada.svg",
+    "body": [
+      "El despacho todavía huele a pintura, café frío y cigarrillos viejos. Ganaste por poco, con una coalición inestable, un país quebrado y demasiados actores convencidos de que van a decirte cómo gobernar.",
+      "Alrededor tuyo ya están los primeros que hablan en nombre de la realidad. La economista insiste en que el lunes abre con presión sobre el dólar. El sindicalista recuerda que nadie votó ajuste. La asesora joven te dice, sin adornos, que si no fijás una línea esta noche, mañana te la fijan otros.",
+      "No se está discutiendo un discurso. Se está discutiendo el tipo de gobierno que empieza." 
+    ],
+    "choices": [
+      {
+        "title": "Orden y sacrificio",
+        "description": "Prometer disciplina, realismo y autoridad.",
+        "effects": {"inflation": -2, "governability": 6, "popularSupport": -6, "street": 4, "business": 8, "union": -5},
+        "log": "Tu discurso inaugural priorizó orden, autoridad y sacrificio. El mercado tomó nota. La calle también.",
+        "next": "market"
+      },
+      {
+        "title": "Prioridad social",
+        "description": "Prometer protección popular y recuperación salarial.",
+        "effects": {"inflation": 2, "governability": -1, "popularSupport": 8, "street": -2, "popularOrg": 4, "union": 6},
+        "log": "Elegiste hablarle primero a los de abajo. Ganaste aire social, pero también abriste dudas entre empresarios y operadores.",
+        "next": "market"
+      },
+      {
+        "title": "Acuerdo nacional",
+        "description": "Convocar a un pacto amplio y de emergencia.",
+        "effects": {"governability": 7, "popularSupport": 3, "street": -1, "governors": 6, "business": 4},
+        "log": "Convocaste a un acuerdo nacional. Nadie te creyó del todo, pero casi todos decidieron esperar.",
+        "next": "market"
+      },
+      {
+        "title": "Señalar enemigos concretos",
+        "description": "Confrontar con especuladores, corporaciones y operadores.",
+        "effects": {"popularSupport": 6, "popularOrg": 6, "street": 3, "business": -8, "judiciary": 5, "media": -8},
+        "log": "Abriste tu gobierno en tono de confrontación. La militancia se enciende; los grupos de poder toman posiciones.",
+        "next": "market"
+      }
+    ]
+  },
+  "market": {
+    "id": "market",
+    "day": 4,
+    "chapter": "Primeras señales",
+    "title": "Apertura del mercado",
+    "speaker": "Ministra de Economía",
+    "portrait": "assets/portraits/economia.svg",
+    "background": "assets/backgrounds/mercados.svg",
+    "body": [
+      "El lunes abre con presión cambiaria. Las mesas de dinero difunden números absurdos, los canales de negocios hablan de vacío de poder y tres exportadores grandes frenan liquidaciones para ver hasta dónde llega el temblor.",
+      "La ministra de Economía te habla con brutalidad profesional: el dólar no es solamente una cotización. Es una forma de disciplina política sobre tu gobierno. Si la primera semana perdés la iniciativa, los próximos meses van a ser de obediencia.",
+      "Tenés que definir si contenés, si señalás culpables, si cedés garantías o si apostás a una demostración de fuerza estatal." 
+    ],
+    "choices": [
+      {
+        "title": "Señal fuerte al mercado",
+        "description": "Garantizar pago, ajuste y ortodoxia relativa.",
+        "effects": {"dollar": -8, "inflation": -2, "popularSupport": -5, "street": 4, "business": 9, "governability": 3},
+        "log": "Calmaste a los operadores con una señal ortodoxa. El dólar afloja, pero el costo político aparece enseguida.",
+        "next": "paritarias"
+      },
+      {
+        "title": "Intervenir y controlar",
+        "description": "Usar reservas, controles y presión oficial.",
+        "effects": {"dollar": -5, "inflation": -1, "reserves": -8, "governability": 2, "business": -4},
+        "log": "Interviniste para fijar autoridad. Ganaste tiempo, aunque consumiste margen material.",
+        "next": "paritarias"
+      },
+      {
+        "title": "Denunciar maniobra especulativa",
+        "description": "Abrir un conflicto político con exportadores y bancos.",
+        "effects": {"dollar": 4, "inflation": 2, "popularSupport": 5, "popularOrg": 3, "business": -9, "media": -6},
+        "log": "Convertiste la corrida en un conflicto político abierto. Parte de la base se entusiasma; el poder económico se endurece.",
+        "next": "paritarias"
+      },
+      {
+        "title": "Mensaje ambiguo, negociar en privado",
+        "description": "Hablar de serenidad mientras abrís canales discretos.",
+        "effects": {"dollar": -2, "governability": 4, "governors": 2, "business": 3, "popularSupport": 1},
+        "log": "Hablaste poco y negociaste mucho. Lograste cierta calma, aunque nadie sabe bien para qué lado vas.",
+        "next": "paritarias"
+      }
+    ]
+  },
+  "paritarias": {
+    "id": "paritarias",
+    "day": 12,
+    "chapter": "Trabajo y salario",
+    "title": "Paritarias tensas",
+    "speaker": "Dirigente sindical histórico",
+    "portrait": "assets/portraits/sindicalista.svg",
+    "background": "assets/backgrounds/sindicato.svg",
+    "body": [
+      "La CGT pide una mesa grande, ordenada y con techo implícito. Los sectores combativos ya están diciendo otra cosa: con esta inflación, firmar a la baja es una derrota antes de empezar.",
+      "En los pasillos del gobierno aparecen dos lenguajes. El de la gobernabilidad: cerrar números, evitar paro, contener. Y el del conflicto: si el salario sigue perdiendo, la calle no se va a dejar administrar con discursos.",
+      "Lo que resuelvas acá va a marcar tu relación con la vieja guardia sindical, con el activismo de base y con los empresarios industriales." 
+    ],
+    "choices": [
+      {
+        "title": "Techo salarial con compensaciones mínimas",
+        "description": "Priorizar previsibilidad para empresarios y gobernadores.",
+        "effects": {"salary": -7, "street": 7, "union": -8, "business": 6, "governability": 4},
+        "log": "Impusiste un techo salarial. Los empresarios respiran; los sindicatos se tensan y el malestar se expande.",
+        "next": "piqueteros"
+      },
+      {
+        "title": "Libre negociación",
+        "description": "Abrir la pulseada sector por sector.",
+        "effects": {"salary": 5, "inflation": 4, "street": -3, "union": 7, "business": -3},
+        "log": "Abriste las paritarias sin corset. Mejoró el clima sindical, pero aumentó la presión inflacionaria.",
+        "next": "piqueteros"
+      },
+      {
+        "title": "Pacto de precios y salarios",
+        "description": "Buscar una salida nacional-popular y pendular.",
+        "effects": {"salary": 2, "inflation": -1, "governability": 6, "business": 2, "union": 3, "governors": 3},
+        "log": "Probaste una salida de concertación. Nadie quedó plenamente satisfecho, pero muchos aceptaron sentarse.",
+        "next": "piqueteros"
+      },
+      {
+        "title": "Respaldar reclamos y alentar organización",
+        "description": "Fortalecer base obrera y sectores combativos.",
+        "effects": {"salary": 4, "street": 2, "popularOrg": 7, "union": 4, "business": -7, "governability": -3},
+        "log": "Te inclinaste hacia abajo. Crece la organización popular, pero también la alarma empresarial y judicial.",
+        "next": "piqueteros"
+      }
+    ]
+  },
+  "piqueteros": {
+    "id": "piqueteros",
+    "day": 21,
+    "chapter": "La calle se mueve",
+    "title": "Corte total en los accesos",
+    "speaker": "Referente territorial",
+    "portrait": "assets/portraits/referente-territorial.svg",
+    "background": "assets/backgrounds/piquete.svg",
+    "body": [
+      "Las organizaciones territoriales cortaron los accesos. Piden alimentos, actualización de programas y respuesta frente a los despidos que ya empiezan a aparecer. La TV abierta habla de caos, pero en los barrios se comenta otra cosa: hambre, changas cortadas, comedores al límite.",
+      "Tu ministra de Seguridad propone despejar. El jefe de Gabinete quiere una mesa discreta. La militancia más joven te advierte que si tratás a los pobres como enemigo, vas a ordenar el país para otros.",
+      "No es solo un corte. Es una definición sobre quién puede ocupar el espacio público y con qué legitimidad." 
+    ],
+    "choices": [
+      {
+        "title": "Negociar y abrir refuerzo alimentario",
+        "description": "Contener conflicto sin escalarlo.",
+        "effects": {"street": -5, "popularSupport": 4, "hunger": -5, "governability": 2, "business": -1},
+        "log": "Negociaste y reforzaste asistencia. Bajó el conflicto inmediato, pero la oposición denuncia debilidad frente al corte.",
+        "next": "provincia"
+      },
+      {
+        "title": "Despejar con fuerzas federales",
+        "description": "Imponer orden rápido y asumir el costo.",
+        "effects": {"street": -3, "popularSupport": -8, "popularOrg": 6, "security": 8, "repression": 9, "media": 5},
+        "log": "Despejaste por la fuerza. Los canales celebran orden; en los barrios y organizaciones se multiplica la bronca.",
+        "next": "provincia"
+      },
+      {
+        "title": "Integrar a las organizaciones a una mesa permanente",
+        "description": "Convertir el fenómeno piquetero en interlocutor político.",
+        "effects": {"street": -2, "popularOrg": 5, "popularSupport": 6, "governability": 1, "business": -3, "governors": -2},
+        "log": "Legitimaste a las organizaciones territoriales como actor. La base lo valora; sectores conservadores hablan de entrega del gobierno a la calle.",
+        "next": "provincia"
+      },
+      {
+        "title": "Dejar que se desgaste solo",
+        "description": "No reprimir, no negociar, esperar.",
+        "effects": {"street": 4, "hunger": 3, "popularSupport": -3, "governability": -2},
+        "log": "Apostaste al desgaste. La escena quedó abierta y la sensación general es de vacío de conducción.",
+        "next": "provincia"
+      }
+    ]
+  },
+  "provincia": {
+    "id": "provincia",
+    "day": 33,
+    "chapter": "Territorio y crisis",
+    "title": "Provincia del norte al borde",
+    "speaker": "Ministro del Interior",
+    "portrait": "assets/portraits/interior.svg",
+    "background": "assets/backgrounds/provincia.svg",
+    "body": [
+      "Una provincia del norte entra en crisis abierta: salarios estatales atrasados, acuartelamiento policial, saqueos y rumores de vínculos entre política local, narcotráfico y cajas paralelas. Los gobernadores oficialistas exigen fondos. Los opositores dicen que la descomposición empezó arriba y va a bajar a todo el país.",
+      "Tu ministro del Interior te advierte que no es un problema local: si la crisis provincial se contagia, los bloques territoriales van a reordenarse contra vos o alrededor tuyo.",
+      "Acá se define cuánto poder real tiene la presidencia sobre el mapa federal." 
+    ],
+    "choices": [
+      {
+        "title": "Enviar fondos y cerrar una tregua",
+        "description": "Salvar la gobernabilidad territorial por arriba.",
+        "effects": {"governability": 6, "governors": 8, "reserves": -6, "popularSupport": -1},
+        "log": "Pusiste plata para apagar el incendio. Los gobernadores te reconocen capacidad de mando, aunque al costo de ceder recursos y autoridad futura.",
+        "next": "factory"
+      },
+      {
+        "title": "Intervenir políticamente la provincia",
+        "description": "Mostrar autoridad federal y asumir la pelea.",
+        "effects": {"governability": 2, "governors": -8, "security": 5, "popularSupport": 2, "judiciary": 4},
+        "log": "Tomaste la provincia como campo de batalla. Parte de la opinión pública celebra decisión; los caudillos territoriales se endurecen.",
+        "next": "factory"
+      },
+      {
+        "title": "Usar la crisis para disciplinar gobernadores",
+        "description": "Negociar apoyos a cambio de asistencia selectiva.",
+        "effects": {"governability": 5, "governors": 4, "popularSupport": -2, "media": -2, "business": 1},
+        "log": "Convertiste el auxilio en una herramienta de rosca. Ganaste votos y resentimientos en la misma jugada.",
+        "next": "factory"
+      },
+      {
+        "title": "Dejar que el gobernador resuelva",
+        "description": "No cargar con una crisis ajena.",
+        "effects": {"governability": -6, "street": 5, "governors": -5, "narcotics": 5, "risk": 4},
+        "log": "Tomaste distancia. La crisis sigue abierta y ahora muchos dudan de la capacidad nacional para cerrar una emergencia territorial.",
+        "next": "factory"
+      }
+    ]
+  },
+  "factory": {
+    "id": "factory",
+    "day": 49,
+    "chapter": "Trabajo, propiedad y contagio",
+    "title": "Toma de fábrica en expansión",
+    "speaker": "Dirigente obrera combativa",
+    "portrait": "assets/portraits/obrera-combativa.svg",
+    "background": "assets/backgrounds/fabrica.svg",
+    "body": [
+      "Una autopartista cerró de hecho, dejó salarios impagos y vació stock durante la noche. La comisión interna respondió ocupando la planta. En dos días, otras fábricas amenazan con seguir el camino. Universitarios, organizaciones territoriales y delegaciones sindicales llegan a la puerta con ollas populares, banderas y abogados.",
+      "Los industriales reclaman que frenes el contagio. La CGT pide mediar. La izquierda habla de control obrero y denuncia que el gobierno, si no interviene, protege a vaciadores. La escena ya superó la fábrica: se convirtió en símbolo.",
+      "No es una discusión legal. Es una discusión sobre propiedad, legitimidad y conducción del conflicto." 
+    ],
+    "choices": [
+      {
+        "title": "Mediar y buscar reactivación controlada",
+        "description": "Evitar expropiación y contener contagio.",
+        "effects": {"governability": 5, "street": -1, "popularSupport": 3, "business": 2, "popularOrg": 1},
+        "log": "Intentaste una salida de compromiso: preservar producción, evitar choque frontal y sostener alguna paz social.",
+        "next": "ending_check"
+      },
+      {
+        "title": "Respaldar ocupación y avanzar sobre la patronal",
+        "description": "Fortalecer organización obrera y desafiar al capital.",
+        "effects": {"popularOrg": 10, "street": 4, "popularSupport": 7, "business": -10, "judiciary": 8, "governability": -3},
+        "log": "Respaldaste la ocupación. La base obrera se fortalece y el conflicto entra en otra fase: ya no se discute sólo salario, sino autoridad social.",
+        "next": "ending_check"
+      },
+      {
+        "title": "Desalojar y garantizar propiedad privada",
+        "description": "Apostar al orden y cerrar el precedente.",
+        "effects": {"street": 6, "popularSupport": -10, "security": 7, "business": 8, "repression": 8, "popularOrg": 4},
+        "log": "Desalojaste la planta. Mandaste una señal fuerte a empresarios, pero el costo social y político se multiplica.",
+        "next": "ending_check"
+      },
+      {
+        "title": "Nacionalizar temporalmente y armar frente amplio",
+        "description": "Buscar una salida nacional-popular con conducción estatal.",
+        "effects": {"governability": 6, "popularSupport": 6, "governors": 3, "business": -2, "union": 5, "popularOrg": 3},
+        "log": "Interveniste con conducción estatal y discurso nacional-popular. No resolviste la contradicción, pero lograste ordenarla bajo tu iniciativa.",
+        "next": "ending_check"
+      }
+    ]
+  }
+}

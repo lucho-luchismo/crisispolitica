@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#1a1f2c"/>
+  <g opacity="0.22" fill="#ffffff">
+    <circle cx="150" cy="120" r="2"/><circle cx="320" cy="210" r="2"/><circle cx="740" cy="180" r="2"/><circle cx="1230" cy="140" r="2"/>
+  </g>
+  <polyline points="90,650 240,620 340,520 500,560 690,370 830,430 960,260 1120,280 1280,140 1490,180" fill="none" stroke="#b23a3a" stroke-width="12"/>
+  <polyline points="90,700 250,710 380,630 490,650 620,610 810,500 980,540 1170,420 1350,360 1490,260" fill="none" stroke="#d4b16d" stroke-width="8"/>
+  <g fill="#243042">
+    <rect x="120" y="760" width="70" height="80"/>
+    <rect x="240" y="710" width="70" height="130"/>
+    <rect x="360" y="660" width="70" height="180"/>
+    <rect x="480" y="590" width="70" height="250"/>
+    <rect x="600" y="520" width="70" height="320"/>
+  </g>
+  <text x="80" y="120" fill="#f1e7d5" font-size="58" font-family="Georgia">Mercados y presión cambiaria</text>
+</svg>

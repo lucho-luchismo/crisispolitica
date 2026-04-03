@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#201919"/>
+  <rect y="660" width="1600" height="240" fill="#141111"/>
+  <circle cx="1260" cy="180" r="90" fill="#c6a45d" opacity="0.9"/>
+  <rect x="430" y="220" width="720" height="430" fill="#c79a9e"/>
+  <rect x="520" y="150" width="540" height="100" fill="#c79a9e"/>
+  <g fill="#f0e5d3" opacity="0.9">
+    <rect x="530" y="320" width="50" height="160"/>
+    <rect x="640" y="320" width="50" height="160"/>
+    <rect x="750" y="320" width="50" height="160"/>
+    <rect x="860" y="320" width="50" height="160"/>
+    <rect x="970" y="320" width="50" height="160"/>
+  </g>
+  <g fill="#131010">
+    <circle cx="240" cy="700" r="36"/><rect x="208" y="736" width="64" height="104"/>
+    <circle cx="360" cy="700" r="36"/><rect x="328" y="736" width="64" height="104"/>
+    <circle cx="480" cy="700" r="36"/><rect x="448" y="736" width="64" height="104"/>
+    <circle cx="1120" cy="700" r="36"/><rect x="1088" y="736" width="64" height="104"/>
+    <circle cx="1240" cy="700" r="36"/><rect x="1208" y="736" width="64" height="104"/>
+    <circle cx="1360" cy="700" r="36"/><rect x="1328" y="736" width="64" height="104"/>
+  </g>
+  <text x="80" y="120" fill="#f3e8d6" font-size="58" font-family="Georgia">Plaza y hegemonía</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="none"/>
+  <ellipse cx="200" cy="470" rx="120" ry="24" fill="#000" opacity="0.15"/>
+  <path d="M115 500 L145 290 L255 290 L285 500" fill="#28303c"/>
+  <circle cx="200" cy="160" r="80" fill="#c38b74"/>
+  <path d="M120 135 q80-92 160 0 q-12-88-80-88 q-68 0-80 88z" fill="#413138"/>
+  <rect x="164" y="230" width="72" height="78" rx="18" fill="#c38b74"/>
+  <circle cx="173" cy="165" r="6" fill="#211818"/>
+  <circle cx="227" cy="165" r="6" fill="#211818"/>
+  <path d="M172 210 q28 12 56 0" stroke="#805248" stroke-width="5" fill="none"/>
+  <rect x="158" y="238" width="84" height="18" fill="#f1e5d4"/>
+  <text x="200" y="42" text-anchor="middle" fill="#f3e8d6" font-size="28" font-family="Georgia">Economía</text>
+</svg>

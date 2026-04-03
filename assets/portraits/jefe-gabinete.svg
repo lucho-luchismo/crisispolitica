@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="none"/>
+  <ellipse cx="200" cy="470" rx="120" ry="24" fill="#000" opacity="0.15"/>
+  <path d="M120 500 L145 300 L255 300 L280 500" fill="#332929"/>
+  <circle cx="200" cy="165" r="82" fill="#c48b72"/>
+  <path d="M118 170 q82-115 164 0 v-34 q-5-74-82-74 q-77 0-82 74z" fill="#2b2020"/>
+  <rect x="162" y="235" width="76" height="88" rx="18" fill="#c48b72"/>
+  <path d="M148 300 q52 26 104 0" fill="#6c2020"/>
+  <circle cx="170" cy="170" r="7" fill="#2a1e1e"/>
+  <circle cx="230" cy="170" r="7" fill="#2a1e1e"/>
+  <path d="M168 212 q32 18 64 0" stroke="#7e4b43" stroke-width="5" fill="none"/>
+  <rect x="162" y="245" width="76" height="14" fill="#f0e4d2"/>
+  <text x="200" y="42" text-anchor="middle" fill="#f3e8d6" font-size="28" font-family="Georgia">Jefe de Gabinete</text>
+</svg>

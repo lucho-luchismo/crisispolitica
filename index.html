@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crisis Política</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div>
+        <h1>Crisis Política</h1>
+        <p class="subtitle">Prototipo narrativo jugable — Presidencia, conflicto y crisis de régimen</p>
+      </div>
+      <div class="topbar-actions">
+        <button id="saveBtn" class="secondary-btn">Guardar</button>
+        <button id="resetBtn" class="danger-btn">Reiniciar</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar left-panel">
+        <section class="panel">
+          <h2>Perfil</h2>
+          <div id="playerSummary" class="summary-box">
+            <p>Sin iniciar partida.</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Variables visibles</h2>
+          <div id="stats"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Panorama</h2>
+          <div id="phenomenaSummary" class="summary-box"></div>
+        </section>
+      </aside>
+
+      <section class="main-panel">
+        <div class="scene-card">
+          <div class="scene-meta">
+            <span id="dayBadge" class="badge">Día 0</span>
+            <span id="chapterBadge" class="badge alt">Prólogo</span>
+          </div>
+
+          <div class="scene-art-wrap">
+            <img id="sceneBackground" class="scene-background" src="assets/backgrounds/casa-rosada.svg" alt="Fondo de escena" />
+            <img id="speakerPortrait" class="speaker-portrait" src="assets/portraits/jefe-gabinete.svg" alt="Retrato del personaje" />
+          </div>
+
+          <div class="scene-text">
+            <h2 id="sceneTitle">Bienvenido</h2>
+            <p id="sceneSpeaker" class="speaker-name">Sistema</p>
+            <div id="sceneBody" class="scene-body"></div>
+          </div>
+
+          <div id="choices" class="choices"></div>
+        </div>
+      </section>
+
+      <aside class="sidebar right-panel">
+        <section class="panel">
+          <h2>Facciones</h2>
+          <div id="factionSummary" class="summary-box"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Bitácora</h2>
+          <div id="log" class="log-box"></div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <div id="characterModal" class="modal open" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2>Crear personaje</h2>
+      <p class="modal-copy">Elegí el perfil inicial de tu presidencia. Esto modifica relaciones, legitimidad y margen político.</p>
+
+      <label>
+        Nombre político
+        <input id="playerName" type="text" maxlength="32" placeholder="Ej.: Valeria Roldán" />
+      </label>
+
+      <label>
+        Género
+        <select id="playerGender">
+          <option value="presidente">Presidente</option>
+          <option value="presidenta">Presidenta</option>
+          <option value="presidencia">Figura presidencial no especificada</option>
+        </select>
+      </label>
+
+      <label>
+        Trayectoria
+        <select id="playerOrigin">
+          <option value="sindical">Sindical</option>
+          <option value="academica">Académica</option>
+          <option value="politica">Política tradicional</option>
+          <option value="outsider">Outsider</option>
+        </select>
+      </label>
+
+      <button id="startBtn" class="primary-btn">Iniciar gobierno</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
